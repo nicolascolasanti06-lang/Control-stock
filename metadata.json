@@ -1,0 +1,6 @@
+{
+  "name": "Control de Stock - Ferretería",
+  "description": "Sistema de gestión de inventario y caja rápida para ferreterías. Sin contraseñas, acceso instantáneo y control de alertas.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
